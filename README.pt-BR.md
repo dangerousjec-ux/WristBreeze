@@ -21,8 +21,8 @@ Os testes foram feitos em um único conjunto:
 | **Ajuste horizontal do vento (posições e oscilação)** | ✅ Testado e funcionando |
 | **Aumentar e diminuir a temperatura** | ✅ Testado e funcionando |
 | Ligar e desligar | ✅ Testado e funcionando |
-| Modo (frio, quente, desumidificar, ventilar, automático) | ⚠️ Deve funcionar, sem confirmação |
-| Velocidade do vento | ⚠️ Deve funcionar, sem confirmação |
+| Modo (frio, quente, desumidificar, ventilar, automático) | ✅ Testado e funcionando |
+| Velocidade do vento | ✅ Testado e funcionando |
 | Vento suave, Eco, Repouso, Saúde, Secagem interna | ⚠️ Deve funcionar, sem confirmação |
 
 As funções com ⚠️ enviam os comandos esperados a um ar simulado, mas ninguém conferiu como um aparelho de verdade reage. **Leve isso em conta antes de instalar.** Se você testar, [conte como foi](../../issues/new/choose).
