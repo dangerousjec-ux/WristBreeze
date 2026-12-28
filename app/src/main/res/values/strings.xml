@@ -1,0 +1,90 @@
+<resources>
+    <string name="app_name" translatable="false">WristBreeze</string>
+    <string name="conectando">Connecting…</string>
+    <string name="tentar">Try again</string>
+    <string name="sair">Sign out</string>
+    <string name="sair_confirma">Tap again to sign out</string>
+    <string name="conta">TCL account</string>
+    <string name="email">Email</string>
+    <string name="senha">Password</string>
+    <string name="mostrar_senha">Show password</string>
+    <string name="ocultar_senha">Hide password</string>
+    <string name="entrar">Sign in</string>
+    <string name="entrando">Signing in…</string>
+    <string name="qual_ar">Which AC?</string>
+    <string name="ar_sem_nome">Air conditioner</string>
+    <string name="desligado">Off</string>
+    <string name="ligado">On</string>
+    <string name="ambiente">Room</string>
+    <string name="ambiente_temp" translatable="false">%1$s · %2$d°</string>
+    <string name="ligar">Turn on</string>
+    <string name="desligar">Turn off</string>
+    <string name="diminuir">Lower temperature</string>
+    <string name="aumentar">Raise temperature</string>
+    <string name="altura">Airflow height</string>
+    <string name="lado">Airflow side</string>
+    <string name="mais">More</string>
+    <string name="modo">Mode</string>
+    <string name="modo_frio">Cool</string>
+    <string name="modo_quente">Heat</string>
+    <string name="modo_desumidificar">Dry</string>
+    <string name="modo_ventilar">Fan</string>
+    <string name="modo_automatico">Auto</string>
+    <string name="velocidade">Fan speed</string>
+    <string name="vel_automatica">Auto</string>
+    <string name="vel_silenciosa">Quiet</string>
+    <string name="vel_baixa">Low</string>
+    <string name="vel_media_baixa">Medium-low</string>
+    <string name="vel_media">Medium</string>
+    <string name="vel_media_alta">Medium-high</string>
+    <string name="vel_alta">High</string>
+    <string name="vel_muito_alta">Very high</string>
+    <string name="vel_turbo" translatable="false">Turbo</string>
+    <string name="vento_suave">Gentle breeze</string>
+    <string name="eco" translatable="false">Eco</string>
+    <string name="repouso">Sleep</string>
+    <string name="saude">Health</string>
+    <string name="secagem">Self-dry</string>
+    <string name="brilho">App brightness</string>
+    <string name="porcento" translatable="false">%1$d%%</string>
+    <string name="menos_brilho">Dimmer</string>
+    <string name="mais_brilho">Brighter</string>
+    <string name="alt_topo">Top</string>
+    <string name="alt_alto">High</string>
+    <string name="meio">Middle</string>
+    <string name="alt_baixo">Low</string>
+    <string name="alt_fundo">Bottom</string>
+    <string name="oscilar_tudo">Full swing</string>
+    <string name="oscilar_cima">Upper swing</string>
+    <string name="oscilar_embaixo">Lower swing</string>
+    <string name="esquerda">Left</string>
+    <string name="meio_esquerda">Center-left</string>
+    <string name="meio_direita">Center-right</string>
+    <string name="direita">Right</string>
+    <string name="oscilar_esquerda">Left swing</string>
+    <string name="oscilar_meio">Center swing</string>
+    <string name="oscilar_direita">Right swing</string>
+    <string name="nao_confirmou">AC did not confirm</string>
+    <string name="erro_login">TCL rejected the sign-in (code %1$s). Check your email and password.</string>
+    <string name="erro_permissao">This account cannot control the AC.</string>
+    <string name="erro_sem_estado">TCL has no status for this AC.</string>
+    <string name="erro_codigo">TCL returned error %1$d.</string>
+    <string name="erro_conexao">No connection. Check the internet on your watch or phone.</string>
+    <string name="erro_resposta">Unexpected response from TCL.</string>
+    <string name="erro_nenhum_ar">No AC in this account. Accept the invitation in the TCL Home app and try again.</string>
+    <string name="erro_ar_mudo">The AC did not report its status. Check that it is online.</string>
+    <string name="comodo_quarto">Bedroom</string>
+    <string name="comodo_quarto_casal">Main bedroom</string>
+    <string name="comodo_quarto_hospedes">Guest room</string>
+    <string name="comodo_quarto_criancas">Kids room</string>
+    <string name="comodo_sala">Living room</string>
+    <string name="comodo_sala_jantar">Dining room</string>
+    <string name="comodo_cozinha">Kitchen</string>
+    <string name="comodo_escritorio">Office</string>
+    <string name="comodo_banheiro">Bathroom</string>
+    <string name="comodo_varanda">Balcony</string>
+    <string name="idioma">Language</string>
+    <string name="idioma_automatico">Same as watch</string>
+    <string name="idioma_en" translatable="false">English</string>
+    <string name="idioma_pt" translatable="false">Português</string>
+</resources>

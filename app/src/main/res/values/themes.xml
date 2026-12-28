@@ -1,0 +1,8 @@
+<resources>
+    <!-- Preto desde a abertura, para não clarear o quarto -->
+    <style name="Escuro" parent="@android:style/Theme.DeviceDefault">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:colorBackground">@android:color/black</item>
+        <item name="android:windowSplashScreenBackground" tools:targetApi="31" xmlns:tools="http://schemas.android.com/tools">@android:color/black</item>
+    </style>
+</resources>

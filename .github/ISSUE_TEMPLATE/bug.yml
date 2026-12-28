@@ -1,0 +1,23 @@
+name: Bug / Problema
+description: Something is not working. / Algo não está funcionando.
+body:
+  - type: markdown
+    attributes:
+      value: "Do not post passwords, emails, tokens or device IDs. / Não publique senhas, e-mails, tokens nem o ID do aparelho."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect? / O que aconteceu e o que você esperava?
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: AC model, watch and app version / Modelo do ar, relógio e versão do app
+    validations:
+      required: true
+  - type: dropdown
+    id: home
+    attributes:
+      label: Does the same action work in TCL Home? / A mesma ação funciona no TCL Home?
+      options: ["Yes / Sim", "No / Não", "Not checked / Não verifiquei"]

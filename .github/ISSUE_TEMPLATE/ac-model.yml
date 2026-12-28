@@ -1,0 +1,48 @@
+name: AC model report / Relato de modelo
+description: Tell us whether WristBreeze works with your AC. / Conte se o WristBreeze funciona com o seu ar.
+title: "[Model] "
+labels: ["model report"]
+body:
+  - type: markdown
+    attributes:
+      value: "Do not post passwords, emails, tokens or device IDs. / Não publique senhas, e-mails, tokens nem o ID do aparelho."
+  - type: input
+    id: ac
+    attributes:
+      label: AC model / Modelo do ar
+      placeholder: TAC-12CHTG2-INV
+    validations:
+      required: true
+  - type: input
+    id: watch
+    attributes:
+      label: Watch and Wear OS version / Relógio e versão do Wear OS
+    validations:
+      required: true
+  - type: input
+    id: app
+    attributes:
+      label: WristBreeze version / Versão do WristBreeze
+      placeholder: "1.2"
+    validations:
+      required: true
+  - type: checkboxes
+    id: works
+    attributes:
+      label: What works / O que funciona
+      options:
+        - label: On and off / Ligar e desligar
+        - label: Temperature / Temperatura
+        - label: Vertical airflow / Altura do vento
+        - label: Horizontal airflow / Lado do vento
+        - label: Mode / Modo
+        - label: Fan speed / Velocidade do vento
+        - label: Gentle breeze / Vento suave
+        - label: Eco
+        - label: Sleep / Repouso
+        - label: Health / Saúde
+        - label: Self-dry / Secagem interna
+  - type: textarea
+    id: notes
+    attributes:
+      label: What did not work, or was not tested / O que não funcionou ou não foi testado

@@ -1,0 +1,10 @@
+build/
+.gradle/
+.kotlin/
+local.properties
+chave/
+*.jks
+teste/offline
+__pycache__/
+/desenhos/
+*.apk
