@@ -21,8 +21,8 @@ Everything here was tested on a single setup:
 | **Horizontal airflow (left/right positions and swing)** | ✅ Tested and working |
 | **Temperature up and down** | ✅ Tested and working |
 | Turn on and off | ✅ Tested and working |
-| Mode (cool, heat, dry, fan, auto) | ⚠️ Should work, not confirmed |
-| Fan speed | ⚠️ Should work, not confirmed |
+| Mode (cool, heat, dry, fan, auto) | ✅ Tested and working |
+| Fan speed | ✅ Tested and working |
 | Gentle breeze, Eco, Sleep, Health, Self-dry | ⚠️ Should work, not confirmed |
 
 The features marked ⚠️ send the expected commands to a simulated AC, but nobody has checked how a real one reacts. **Please keep that in mind before installing.** If you try them, [tell us how it went](../../issues/new/choose).
